@@ -142,7 +142,7 @@ li:nth-child(7) { animation-delay: 3.5s; }
 form {
     min-width: 20em;
     width: 30%;
-    margin: 5em;
+    margin: 1em 5em;
     padding: 1em;
     border: solid white;
     background-color: black;
@@ -157,7 +157,7 @@ form {
 input[type="submit"], button {
     font-family: inherit;
     padding: 1em 1.75em;
-    margin: 1em auto;
+    margin: 0.5em auto;
     background-color: blue;
     color: white;
     border: white solid 2px;
@@ -211,8 +211,8 @@ div label {
 }
 
 .radio-box {
-    width: 60%;
-    margin: 1.5em auto;
+    width: 80%;
+    margin: 0.5em auto;
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
@@ -223,10 +223,10 @@ div label {
 }
 
 input[type=text] {
-    padding: 0.75em;
+    padding: 0.5em;
     border-radius: 1em;
     border: solid gray 2px;
-    margin: 1em 0;
+    margin: 0.5em 0;
     font-size: clamp(1em, 1vw, 1.5em);
 }
 
@@ -252,6 +252,8 @@ input[type=text] {
   display: block;
   visibility: hidden;
   white-space: nowrap;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: clamp(1em, 1vw, 1.5em);
 }
 
 .radio-card label {
