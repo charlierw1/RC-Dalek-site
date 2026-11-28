@@ -9,10 +9,12 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js" async></script>
+    <script src="js/hero-background.js" defer></script>
 </head>
 <body>
     <main>
         <section class="purchase-container">   
+            <canvas class="hero-background" aria-hidden="true"></canvas>
             <h1>12" Radio Controlled Dalek Sec</h1>
                 <model-viewer 
                     id="dalek-model"
@@ -167,6 +169,6 @@
             <li>Dalek Model by <a href="https://sketchfab.com/timblewee/models" target="_blank">Timblewee</a></li>
         </ul>
     </footer>
-    <script src="script.js"></script>
+    <script src="js/draw-lines.js"></script>
 </body>
 </html>
